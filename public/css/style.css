@@ -1,0 +1,201 @@
+
+        :root {
+            --primary-purple: #9A2CBB;
+            --dark-background: #000000;
+        }
+
+        body {
+            background-color: var(--dark-background);
+            color: #ffffff;
+            font-family: 'Almarai', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- الهيدر --- */
+        .navbar {
+            background-color: transparent;
+            padding-top: 20px;
+        }
+        
+        .navbar-brand img {
+            height: 35px;
+            width: auto;
+           
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-size: 16px;
+            font-weight: 400;
+            margin-right: 25px;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-purple) !important;
+        }
+
+        /* --- قسم الـ Hero --- */
+        .hero-section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .hero-gradient-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 60% 40%, #521664 0%, var(--dark-background) 65%);
+            z-index: 1;
+        }
+
+        .hero-content-wrapper {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text-side {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .hero-subtitle {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+
+        .hero-title {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 0;
+            color: #fff;
+        }
+
+      
+        .hero-image-side {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .x-icon-glass {
+            max-width: 100%;
+            height: auto;
+            max-height: 400px; 
+            filter: drop-shadow(0 0 20px rgba(154, 44, 187, 0.4));
+        }
+
+        /* --- قسم الخدمات --- */
+      .hero-section {
+        padding: 80px 0;
+        position: relative;
+        background: radial-gradient(circle at 83% 90%, rgba(154, 44, 187, 0.8) 0%, rgba(0, 0, 0, 1) 69%);
+       
+        }
+
+        .services-main-title {
+            color: #fff;
+            font-size: 40px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 80px;
+            letter-spacing: 0.5px;
+        }
+
+        /* كروت الخدمات */
+        .service-column {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .service-card {
+            background-color: transparent;
+            width: 280px;
+            height: 280px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(154, 44, 187, 0.35); 
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(154, 44, 187, 0.5);
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(154, 44, 187, 0.1) 0%, rgba(82, 22, 100, 0.3) 100%);
+            z-index: 1;
+        }
+
+        .service-title {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0;
+            z-index: 2;
+            text-transform: capitalize;
+        }
+
+
+    .services-section {
+ 
+   
+       background: radial-gradient(circle at 87% 10%, rgba(161, 17, 205, 0.8) 0%, rgba(0, 0, 0, 1) 50%);
+       min-height: 100vh;
+       display: flex;
+       align-items: center;
+       color: white;
+      }
+
+        
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background-color: rgba(0, 0, 0, 0.95);
+                padding: 20px;
+                border-radius: 10px;
+                margin-top: 15px;
+            }
+            .nav-link {
+                margin: 10px 0;
+                text-align: right;
+            }
+
+            .navbar{
+            background-color: black;
+            }
+ 
+            .hero-text-side {
+                text-align: center;
+                margin-top: 40px;
+                order: 2; 
+            }
+            .hero-image-side {
+                order: 1;
+                margin-bottom: 20px;
+            }
+            .hero-title { font-size: 42px; }
+            .hero-subtitle { font-size: 18px; }
+            .service-card { width: 220px; height: 220px; }
+            .service-title { font-size: 20px; }
+        }
+    
